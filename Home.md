@@ -1,3 +1,3 @@
 Welcome to the AC-Damage-Calculator wiki! More info coming soon...
 
-![image](https://user-images.githubusercontent.com/105719338/169561803-7e51419c-6fb8-475e-adf9-315ecacda67d.png)
+![image](https://user-images.githubusercontent.com/105719338/169563610-b9ac036e-7cf8-4457-b185-2a623d618eca.png)
